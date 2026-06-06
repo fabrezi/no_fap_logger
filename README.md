@@ -11,4 +11,10 @@ Create a simple logging mechanism to keep track of the activity.
 - [] `x` and `o` is used for the pass and fail day.
 - [] Create a method to update the table through cmd prompt.
 
+## How to Setup
+
+- ??
+
+
+
 ### References
