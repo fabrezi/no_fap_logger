@@ -24,3 +24,6 @@ Simply copy the `logger.bat` file and setup the database. Run the batch file in 
 
 > Although most users think of the shell as an interactive command interpreter, it is really a programming language in which each statement runs a command. Because it must satisfy both the interactive and programming aspects of command execution, it is a strange language, shaped as much by history as by design.
 ~ Rob Pike
+
+- Command Line is a shell that reads text.
+- Shell: The outer layer of OS which allows the user tio interact with the Kernel layer. Shell has two types: graphics (windows icons) and text-based (command line).
