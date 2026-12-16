@@ -4,6 +4,8 @@
 
 Create a simple logging mechanism to keep track of the activity. 
 
+Simply copy the `logger.bat` file and setup the database. Run the batch file in cmd and you are good to go.
+
 ## Components
 
 - [] Setup a date to initiate. Then it should make the 90 day end date.
@@ -11,10 +13,8 @@ Create a simple logging mechanism to keep track of the activity.
 - [] `x` and `o` is used for the pass and fail day.
 - [] Create a method to update the table through cmd prompt.
 
-## How to Setup
-
-- ??
-
 
 
 ### References
+
+- [video](https://www.youtube.com/watch?v=5e3ohIHE0FY)
