@@ -18,3 +18,9 @@ Simply copy the `logger.bat` file and setup the database. Run the batch file in 
 ### References
 
 - [video](https://www.youtube.com/watch?v=5e3ohIHE0FY)
+
+
+#### Notes
+
+> Although most users think of the shell as an interactive command interpreter, it is really a programming language in which each statement runs a command. Because it must satisfy both the interactive and programming aspects of command execution, it is a strange language, shaped as much by history as by design.
+~ Rob Pike
